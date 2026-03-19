@@ -59,7 +59,7 @@ public class FindElementsTests {
 
     }
     @Test
-    public void findElementByClassName(){
+    public void findElementByClassName() {
         WebElement telephone = driver.findElement(By.className("telephone"));
         System.out.println(telephone.getText());
 
@@ -69,6 +69,20 @@ public class FindElementsTests {
 
     }
 
+    @Test
+    public void findElementByLinkText(){
+        WebElement linkText = driver.findElement(By.linkText("Let car work"));
+        System.out.println(linkText.getText());
+
+        WebElement linkText2 = driver.findElement(By.linkText("Los Angeles"));
+        System.out.println(linkText2.getText());
+    }
+
+    @Test
+    public void findElementByPartialLinkText(){
+        WebElement partialLinkText = driver.findElement(By.partialLinkText("work"));
+        System.out.println(partialLinkText.getText());
+    }
 
     @AfterMethod(enabled = false)
     public void tearDown(){
